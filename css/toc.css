@@ -10,12 +10,6 @@
   pointer-events: none;
 }
 
-.post .entry > span {
-  /** hide auto generated toc sections */
-  display: block;
-  height: 1px;
-}
-
 .toc {
   position: absolute;
   top: 0;
