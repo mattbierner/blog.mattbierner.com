@@ -4,7 +4,7 @@ title: "Reality Filters"
 description: Paint image filters onto the world around you with this augmented reality app for iOS
 series: arr
 titleImage:
-    file: 'title.gif'
+    file: 'title-poster.jpg'
 titleVideo:
     file: 'title.mp4'
 links:

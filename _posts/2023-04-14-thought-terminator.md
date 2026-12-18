@@ -3,7 +3,7 @@ layout: post
 title: "The Thought Terminator"
 description: "An AI assistant that completes my thoughts for me"
 titleImage:
-    file: 'title.jpg'
+    file: 'title-poster.jpg'
 titleVideo:
     file: 'title.mp4'
 ---

@@ -4,7 +4,7 @@ title: "Ferro Music Viz: A Snapchat Lens"
 description: Bringing one of Beatsy's visualizers to Snapchat
 series: arr
 titleImage:
-    file: 'title.gif'
+    file: 'title-poster.jpg'
 titleVideo:
     file: 'title.mp4'
 links:

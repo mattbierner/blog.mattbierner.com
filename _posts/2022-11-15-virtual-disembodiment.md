@@ -4,7 +4,7 @@ title: "Virtual Disembodiment"
 description: "AR app connecting fleshy spheres up to haptic vest"
 series: arr
 titleImage:
-    file: 'demo.gif'
+    file: 'demo-poster.jpg'
 titleVideo:
     file: 'demo.mp4'
 ---

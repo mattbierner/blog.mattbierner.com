@@ -4,7 +4,7 @@ title: "Augmented Reality Shadowgraphery"
 description: "A demo of augmented reality shadowgraphery"
 series: arr
 titleImage:
-    file: 'title.gif'
+    file: 'title-poster.jpg'
 titleVideo:
     file: 'title.mp4'
 ---

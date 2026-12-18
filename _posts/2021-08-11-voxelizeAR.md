@@ -4,7 +4,7 @@ title: "VoxelizeAR"
 description: Turn the world around you into voxels with this iOS augmented reality app
 series: arr
 titleImage:
-    file: 'title.gif'
+    file: 'title-poster.jpg'
 titleVideo:
     file: 'title.mp4'
 links:

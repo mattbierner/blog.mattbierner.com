@@ -4,7 +4,7 @@ title: "Beatsy App Clip Codes"
 description: Using stickers for music discovery
 series: arr
 titleImage:
-    file: 'title.gif'
+    file: 'title-poster.jpg'
 titleVideo:
     file: 'title.mp4'
 ---

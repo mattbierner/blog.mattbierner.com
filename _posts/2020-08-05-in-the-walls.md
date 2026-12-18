@@ -4,7 +4,7 @@ title: "In The Walls"
 description: 'iOS app about putting your face in walls'
 series: arr
 titleImage:
-    file: 'title.gif'
+    file: 'title-poster.png'
 titleVideo:
     file: 'title.mp4'
 links:

@@ -4,7 +4,7 @@ title: "Fire-Toolz AR musical experience for Beatsy "
 description: "Introducing the &#124;ØFF&#124; 2 Łos† Vagus Fire-Toolz augmented reality musical experience for Beatsy"
 series: arr
 titleImage:
-    file: 'title.gif'
+    file: 'title-poster.jpg'
 titleVideo:
     file: 'title.mp4'
 links:

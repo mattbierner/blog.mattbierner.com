@@ -3,7 +3,7 @@ layout: post
 title: "Phonogram"
 description: "iOS app for sharing short audio messages paired with augmented reality effects"
 titleImage:
-    file: 'title.png'
+    file: 'title-poster.jpg'
 titleVideo:
     file: 'title.mp4'
 links:

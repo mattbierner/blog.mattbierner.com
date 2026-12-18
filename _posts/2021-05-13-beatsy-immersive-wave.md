@@ -4,7 +4,7 @@ title: "Beatsy Immersive Wave visualizer"
 description: A new immersive 3D music visualizer for Beatsy
 series: arr
 titleImage:
-    file: 'title.gif'
+    file: 'title-poster.jpg'
 titleVideo:
     file: 'title.mp4'
 links:
