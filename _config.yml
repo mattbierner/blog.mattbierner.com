@@ -4,10 +4,13 @@ description: "Sending things to Earth... Bits... Html... Rainbows..."
 url: https://blog.mattbierner.com
 paginate: 10
 
-google_analytics: UA-69534023-1
+google_analytics: G-KW6QZS4SH5
 
 
 baseurl: ""
+
+# Disable the default GitHub Pages theme. The site has its own layouts and styles.
+theme: null
 
 kramdown:
   input: GFM
@@ -21,7 +24,7 @@ future: true
 feed:
   path: atom.xml
 
-gems:
+plugins:
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-paginate

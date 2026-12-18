@@ -3,31 +3,53 @@
     <meta http-equiv='X-UA-Compatible' content='IE=edge'>
     <meta name='viewport' content='width=device-width, initial-scale=1.0, maximum-scale=1.0'>
 
-    <meta name="twitter:card" content="summary">
+{%- if page.description -%}
+    {%- assign meta_desc = page.description | markdownify -%}
+{%- elsif page.excerpt -%}
+    {%- assign meta_desc = page.excerpt -%}
+{%- else -%}
+    {%- assign meta_desc = site.description -%}
+{%- endif -%}
+{%- assign meta_desc = meta_desc | strip_html | normalize_whitespace | strip | escape_once -%}
+{%- if meta_desc == '' -%}{%- assign meta_desc = site.description | escape_once -%}{%- endif -%}
+{%- assign meta_title = page.title | default: site.name | escape_once -%}
+{%- assign meta_url = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- if page.titleVideo and page.titleImage -%}
+    {%- assign meta_type = 'video.other' -%}
+{%- elsif page.collection == 'posts' -%}
+    {%- assign meta_type = 'article' -%}
+{%- else -%}
+    {%- assign meta_type = 'website' -%}
+{%- endif %}
+
+    <link rel="canonical" href="{{ meta_url }}" />
+    <meta property="og:url" content="{{ meta_url }}" />
+    <meta property="og:site_name" content="{{ site.name | escape_once }}" />
+    <meta property="og:type" content="{{ meta_type }}" />
+
+    <meta name="twitter:card" content="{% if page.titleImage %}summary_large_image{% else %}summary{% endif %}">
     <meta name="twitter:creator" content="@mattbierner">
     <meta name="author" content="{{ site.author }}" />
 
-{% if page.title %}
-    <meta property="og:title" content="{{ page.title }}" />
-    <meta property="twitter:title" content="{{ page.title }}" />
-{% endif %}
+    <meta property="og:title" content="{{ meta_title }}" />
+    <meta name="twitter:title" content="{{ meta_title }}" />
 
-{% if page.description %}
-    <meta name="description" content="{{ page.description | strip_html }}" />
-    <meta property="og:description" content="{{ page.description | strip_html }}" />
-    <meta name="twitter:description" content="{{ page.description | strip_html }}">
-{% elsif page.excerpt %}
-    <meta name="description" content="{{ page.excerpt | strip_html }}" />
-    <meta property="og:description" content="{{ page.excerpt | strip_html }}" />
-    <meta name="twitter:description" content="{{ page.excerpt | strip_html }}">
-{% else %}
-    <meta name="description" content="{{ site.description }}">
-    <meta property="og:description" content="{{ site.description }}" />
-{% endif %}
+    <meta name="description" content="{{ meta_desc }}" />
+    <meta property="og:description" content="{{ meta_desc }}" />
+    <meta name="twitter:description" content="{{ meta_desc }}" />
 
 {% if page.titleImage %}
     {% capture image_src %}{% if page.titleImage.file %}{{ site.url }}/content/{{ page.path | remove_first:'_posts/' | split:'.' | first }}/{{ page.titleImage.file }}{% else %}{{ page.titleImage.url }}{% endif %}{% endcapture %}
+    <meta property="og:image" content="{{ image_src }}" />
+    <meta property="og:image:alt" content="{{ meta_title }}" />
     <meta name="twitter:image" content="{{ image_src }}">
+{% endif %}
+
+{% if page.titleVideo and page.titleImage %}
+    {% capture video_src %}{% if page.titleVideo.file %}{{ site.url }}/content/{{ page.path | remove_first:'_posts/' | split:'.' | first }}/{{ page.titleVideo.file }}{% else %}{{ page.titleVideo.url }}{% endif %}{% endcapture %}
+    <meta property="og:video" content="{{ video_src }}" />
+    <meta property="og:video:secure_url" content="{{ video_src }}" />
+    <meta property="og:video:type" content="video/mp4" />
 {% endif %}
 
 
